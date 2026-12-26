@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const WORKOUT_API = 'http://localhost:5000/api/workouts';
-const PROTEIN_API = 'http://localhost:5000/api/protein';
+const WORKOUT_API = 'https://fitrack-mern.onrender.com/api/workouts';
+const PROTEIN_API = 'https://fitrack-mern.onrender.com/api/protein';
 
 const QUICK_FOODS = [
   { name: '3 Boiled Eggs', protein: 18, calories: 210, mealType: 'Breakfast' },
